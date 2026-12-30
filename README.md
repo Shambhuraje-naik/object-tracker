@@ -22,3 +22,6 @@ A computer vision pipeline that processes video frame-by-frame by combining **YO
 1. Install dependencies:
    ```bash
    pip install opencv-python mediapipe ultralytics
+
+
+OUTPUT: <img width="703" height="641" alt="Screenshot 2026-12-30 110643" src="https://github.com/user-attachments/assets/18c0f6a8-daf5-4e70-a061-cd09f54841ff" />
